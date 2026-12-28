@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,17 +33,30 @@
       </a>
 
       <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
-        <a href="#profil"     class="nav-link active" data-section="profil">Profil</a>
-        <a href="#about"      class="nav-link"        data-section="about">About</a>
-        <a href="#portofolio" class="nav-link"        data-section="portofolio">Portofolio</a>
-        <a href="#contact"    class="nav-link"        data-section="contact">Contact</a>
+        <a href="#profil"     class="nav-link active" data-section="profil"     data-i18n="nav.profil">Profil</a>
+        <a href="#about"      class="nav-link"        data-section="about"      data-i18n="nav.about">About</a>
+        <a href="#portofolio" class="nav-link"        data-section="portofolio" data-i18n="nav.portofolio">Portofolio</a>
+        <a href="#contact"    class="nav-link"        data-section="contact"    data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
+        <!-- Language Switcher (ID / EN) -->
+        <div class="lang-switch" role="group" aria-label="Pilih Bahasa / Select Language">
+          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Theme Switcher (Dark / Light) -->
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti mode tampilan" title="Ganti Mode (Dark / Light)">
+          <i class="ri-sun-line theme-icon theme-icon--sun" aria-hidden="true"></i>
+          <i class="ri-moon-clear-line theme-icon theme-icon--moon" aria-hidden="true"></i>
+        </button>
+
         <a href="#contact" class="nav-cta">
-          <span>Kolaborasi</span>
+          <span data-i18n="nav.cta">Kolaborasi</span>
           <i class="ri-arrow-right-up-line"></i>
         </a>
+
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -61,23 +74,23 @@
         <div class="hero-content">
           <div class="hero-badge reveal-hero" style="--delay: 0.05s">
             <span class="status-pulse"></span>
-            <span>Tersedia untuk proyek &amp; kolaborasi</span>
+            <span data-i18n="hero.badge">Tersedia untuk proyek &amp; kolaborasi</span>
           </div>
 
           <h1 class="hero-title reveal-hero" style="--delay: 0.14s">
-            Halo, Saya <br />
+            <span data-i18n="hero.greeting">Halo, Saya</span> <br />
             <span class="text-gradient">Abrizal Raka</span>
             <span class="hero-lastname">Firdiyanto</span>
           </h1>
 
           <div class="hero-role reveal-hero" style="--delay: 0.22s">
-            <span class="role-prefix">Fokus pada</span>
+            <span class="role-prefix" data-i18n="hero.rolePrefix">Fokus pada</span>
             <span class="typing-text" id="typingText">Junior Web Developer</span>
             <span class="typing-cursor" aria-hidden="true"></span>
           </div>
 
           <!-- EDIT: Deskripsi Anda -->
-          <p class="hero-desc reveal-hero" style="--delay: 0.3s">
+          <p class="hero-desc reveal-hero" style="--delay: 0.3s" data-i18n-html="hero.desc">
             Saya adalah mahasiswa semester 4 Manajemen Informatika yang juga bekerja sebagai
             <strong>Junior Web Developer</strong>. Saya mengkhususkan diri dalam
             <em>requirement gathering</em>, koordinasi proyek, dan dokumentasi teknis untuk
@@ -86,11 +99,11 @@
 
           <div class="hero-cta-group reveal-hero" style="--delay: 0.38s">
             <a href="#contact" class="btn btn--primary">
-              <span>Hubungi Saya</span>
+              <span data-i18n="hero.ctaPrimary">Hubungi Saya</span>
               <i class="ri-send-plane-fill"></i>
             </a>
             <a href="#portofolio" class="btn btn--glass">
-              <span>Lihat Portofolio</span>
+              <span data-i18n="hero.ctaSecondary">Lihat Portofolio</span>
               <i class="ri-arrow-down-line"></i>
             </a>
           </div>
@@ -98,17 +111,17 @@
           <div class="hero-stats reveal-hero" style="--delay: 0.46s">
             <div class="stat-item">
               <span class="stat-value">3+</span>
-              <span class="stat-label">Proyek Terpilih</span>
+              <span class="stat-label" data-i18n="hero.stat1">Proyek Terpilih</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
               <span class="stat-value">5+</span>
-              <span class="stat-label">Keahlian IT</span>
+              <span class="stat-label" data-i18n="hero.stat2">Keahlian IT</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
               <span class="stat-value">UNESA</span>
-              <span class="stat-label">Manajemen Informatika</span>
+              <span class="stat-label" data-i18n="hero.stat3">Manajemen Informatika</span>
             </div>
           </div>
         </div>
@@ -132,7 +145,7 @@
               </div>
               <div class="chip-text">
                 <strong>Web Developer</strong>
-                <small>Frontend &amp; Docs</small>
+                <small data-i18n="hero.chip1Sub">Frontend &amp; Dokumentasi</small>
               </div>
             </div>
 
@@ -142,7 +155,7 @@
               </div>
               <div class="chip-text">
                 <strong>Project &amp; Analyst</strong>
-                <small>Requirement Gathering</small>
+                <small data-i18n="hero.chip2Sub">Requirement Gathering</small>
               </div>
             </div>
           </div>
@@ -153,7 +166,7 @@
       <!-- Scroll Down Cue -->
       <a href="#about" class="scroll-cue" aria-label="Gulir ke bagian About">
         <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
-        <span class="scroll-label">Scroll</span>
+        <span class="scroll-label" data-i18n="hero.scroll">Gulir</span>
       </a>
     </section>
 
@@ -161,21 +174,21 @@
     <!-- ======================== MARQUEE STRIP ======================== -->
     <div class="marquee-strip" aria-hidden="true">
       <div class="marquee-track">
-        <span><i class="ri-sparkling-2-fill"></i> Requirement Gathering</span>
-        <span><i class="ri-sparkling-2-fill"></i> Web Development</span>
-        <span><i class="ri-sparkling-2-fill"></i> Dokumentasi Teknis</span>
-        <span><i class="ri-sparkling-2-fill"></i> Koordinasi Proyek</span>
-        <span><i class="ri-sparkling-2-fill"></i> Mobile App Development</span>
-        <span><i class="ri-sparkling-2-fill"></i> Jaringan Komputer</span>
-        <span><i class="ri-sparkling-2-fill"></i> Konsultan IT</span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.1">Requirement Gathering</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.2">Pengembangan Web</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.3">Dokumentasi Teknis</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.4">Koordinasi Proyek</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.5">Pengembangan Aplikasi Mobile</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.6">Jaringan Komputer</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.7">Konsultan IT</em></span>
         <!-- Duplikasi untuk looping mulus -->
-        <span><i class="ri-sparkling-2-fill"></i> Requirement Gathering</span>
-        <span><i class="ri-sparkling-2-fill"></i> Web Development</span>
-        <span><i class="ri-sparkling-2-fill"></i> Dokumentasi Teknis</span>
-        <span><i class="ri-sparkling-2-fill"></i> Koordinasi Proyek</span>
-        <span><i class="ri-sparkling-2-fill"></i> Mobile App Development</span>
-        <span><i class="ri-sparkling-2-fill"></i> Jaringan Komputer</span>
-        <span><i class="ri-sparkling-2-fill"></i> Konsultan IT</span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.1">Requirement Gathering</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.2">Pengembangan Web</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.3">Dokumentasi Teknis</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.4">Koordinasi Proyek</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.5">Pengembangan Aplikasi Mobile</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.6">Jaringan Komputer</em></span>
+        <span><i class="ri-sparkling-2-fill"></i> <em data-i18n="marquee.7">Konsultan IT</em></span>
       </div>
     </div>
 
@@ -183,9 +196,9 @@
     <!-- ======================== ABOUT ======================== -->
     <section class="section" id="about">
       <div class="section-heading" data-aos="fade-up">
-        <span class="section-eyebrow">Tentang Saya</span>
-        <h2 class="section-title">Pendidikan &amp; <span class="text-gradient">Keahlian</span></h2>
-        <p class="section-subtitle">
+        <span class="section-eyebrow" data-i18n="about.eyebrow">Tentang Saya</span>
+        <h2 class="section-title" data-i18n-html="about.title">Pendidikan &amp; <span class="text-gradient">Keahlian</span></h2>
+        <p class="section-subtitle" data-i18n="about.subtitle">
           Latar belakang akademik serta kompetensi teknis yang saya kembangkan untuk membangun solusi digital yang terstruktur.
         </p>
       </div>
@@ -200,8 +213,8 @@
               <i class="ri-graduation-cap-fill"></i>
             </div>
             <div>
-              <span class="bento-kicker">Riwayat</span>
-              <h3 class="bento-title">Pendidikan</h3>
+              <span class="bento-kicker" data-i18n="about.eduKicker">Riwayat</span>
+              <h3 class="bento-title" data-i18n="about.eduTitle">Pendidikan</h3>
             </div>
           </div>
 
@@ -210,10 +223,10 @@
               <div class="edu-dot edu-dot--active"></div>
               <div class="edu-content">
                 <div class="edu-meta">
-                  <span class="edu-tag edu-tag--gold">Kuliah • Aktif</span>
+                  <span class="edu-tag edu-tag--gold" data-i18n="about.edu1Tag">Kuliah • Aktif</span>
                 </div>
                 <h4>Universitas Negeri Surabaya (UNESA)</h4>
-                <p>Manajemen Informatika — Semester 4</p>
+                <p data-i18n="about.edu1Desc">Manajemen Informatika — Semester 4</p>
               </div>
             </div>
 
@@ -221,10 +234,10 @@
               <div class="edu-dot"></div>
               <div class="edu-content">
                 <div class="edu-meta">
-                  <span class="edu-tag">SMK</span>
+                  <span class="edu-tag" data-i18n="about.edu2Tag">SMK</span>
                 </div>
                 <h4>SMKN 3 Buduran</h4>
-                <p>Teknik Komputer dan Jaringan</p>
+                <p data-i18n="about.edu2Desc">Teknik Komputer dan Jaringan</p>
               </div>
             </div>
           </div>
@@ -239,8 +252,8 @@
             </div>
           </div>
           <div class="visual-caption">
-            <h4>Jembatan Bisnis &amp; Teknologi</h4>
-            <p>Menerjemahkan kebutuhan klien menjadi spesifikasi teknis yang jelas dan siap dikembangkan.</p>
+            <h4 data-i18n="about.visualTitle">Jembatan Bisnis &amp; Teknologi</h4>
+            <p data-i18n="about.visualDesc">Menerjemahkan kebutuhan klien menjadi spesifikasi teknis yang jelas dan siap dikembangkan.</p>
           </div>
         </article>
 
@@ -252,39 +265,39 @@
               <i class="ri-tools-fill"></i>
             </div>
             <div>
-              <span class="bento-kicker">Kompetensi</span>
-              <h3 class="bento-title">Keahlian</h3>
+              <span class="bento-kicker" data-i18n="about.skillsKicker">Kompetensi</span>
+              <h3 class="bento-title" data-i18n="about.skillsTitle">Keahlian</h3>
             </div>
           </div>
 
           <div class="skills-list">
             <div class="skill-pill">
               <span class="skill-icon skill-icon--blue"><i class="ri-file-search-line"></i></span>
-              <span class="skill-name">Analisis Kebutuhan Aplikasi</span>
+              <span class="skill-name" data-i18n="about.skill1">Analisis Kebutuhan Aplikasi</span>
               <i class="ri-check-line skill-check"></i>
             </div>
 
             <div class="skill-pill">
               <span class="skill-icon skill-icon--cyan"><i class="ri-global-line"></i></span>
-              <span class="skill-name">Pengembangan Web</span>
+              <span class="skill-name" data-i18n="about.skill2">Pengembangan Web</span>
               <i class="ri-check-line skill-check"></i>
             </div>
 
             <div class="skill-pill">
               <span class="skill-icon skill-icon--gold"><i class="ri-smartphone-line"></i></span>
-              <span class="skill-name">Pengembangan Aplikasi Mobile</span>
+              <span class="skill-name" data-i18n="about.skill3">Pengembangan Aplikasi Mobile</span>
               <i class="ri-check-line skill-check"></i>
             </div>
 
             <div class="skill-pill">
               <span class="skill-icon skill-icon--indigo"><i class="ri-router-line"></i></span>
-              <span class="skill-name">Jaringan Komputer</span>
+              <span class="skill-name" data-i18n="about.skill4">Jaringan Komputer</span>
               <i class="ri-check-line skill-check"></i>
             </div>
 
             <div class="skill-pill">
               <span class="skill-icon skill-icon--teal"><i class="ri-customer-service-2-line"></i></span>
-              <span class="skill-name">Konsultan IT</span>
+              <span class="skill-name" data-i18n="about.skill5">Konsultan IT</span>
               <i class="ri-check-line skill-check"></i>
             </div>
           </div>
@@ -297,9 +310,9 @@
     <!-- ======================== PORTOFOLIO ======================== -->
     <section class="section" id="portofolio">
       <div class="section-heading" data-aos="fade-up">
-        <span class="section-eyebrow">Karya Pilihan</span>
-        <h2 class="section-title">Portofolio <span class="text-gradient">Proyek</span></h2>
-        <p class="section-subtitle">
+        <span class="section-eyebrow" data-i18n="porto.eyebrow">Karya Pilihan</span>
+        <h2 class="section-title" data-i18n-html="porto.title">Portofolio <span class="text-gradient">Proyek</span></h2>
+        <p class="section-subtitle" data-i18n="porto.subtitle">
           Beberapa aplikasi web dan landing page yang telah saya rancang dan kembangkan.
         </p>
       </div>
@@ -309,10 +322,6 @@
         <!-- ── PROYEK 1: SIPIRANG ── -->
         <article class="porto-card tilt-card" data-aos="fade-up" data-aos-delay="50">
           <div class="card-spotlight" aria-hidden="true"></div>
-          <!--
-            EDIT: Jika ingin pakai screenshot asli, ganti blok .porto-mockup dengan:
-            <img src="IMG/sipirang.png" alt="SIPIRANG" class="porto-real-img" />
-          -->
           <div class="porto-preview porto-preview--blue">
             <div class="porto-mockup">
               <div class="mockup-bar">
@@ -320,15 +329,15 @@
                 <div class="mockup-url">sipirang.unesa.ac.id</div>
               </div>
               <div class="mockup-body">
-                <div class="mockup-badge"><i class="ri-building-2-line"></i> Sistem Informasi</div>
+                <div class="mockup-badge"><i class="ri-building-2-line"></i> <span data-i18n="porto.p1Badge">Sistem Informasi</span></div>
                 <div class="mockup-cards">
                   <div class="m-card m-card--accent">
                     <i class="ri-calendar-check-line"></i>
-                    <span>Jadwal Ruangan</span>
+                    <span data-i18n="porto.p1Mock1">Jadwal Ruangan</span>
                   </div>
                   <div class="m-card">
                     <i class="ri-shield-check-line"></i>
-                    <span>Bebas Konflik</span>
+                    <span data-i18n="porto.p1Mock2">Bebas Konflik</span>
                   </div>
                 </div>
               </div>
@@ -338,16 +347,16 @@
 
           <div class="porto-body">
             <div class="porto-tags">
-              <span class="porto-tag">Web Application</span>
+              <span class="porto-tag" data-i18n="porto.p1Tag1">Aplikasi Web</span>
               <span class="porto-tag porto-tag--gold">UNESA Vokasi</span>
             </div>
             <h3 class="porto-title">SIPIRANG</h3>
-            <p class="porto-desc">
+            <p class="porto-desc" data-i18n="porto.p1Desc">
               SIPIRANG (Sistem Informasi Peminjaman Ruangan) merupakan aplikasi yang didesain untuk menjawab permasalahan konflik penggunaan ruangan di Fakultas Vokasi Universitas Negeri Surabaya.
             </p>
             <a href="https://drive.google.com/file/d/1h2bR1zvP3SctUOt--YWkf2lRqCyQh7Gd/view?usp=sharing"
                class="porto-link" target="_blank" rel="noopener">
-              <span>Selengkapnya</span>
+              <span data-i18n="porto.p1Btn">Selengkapnya</span>
               <i class="ri-arrow-right-up-line"></i>
             </a>
           </div>
@@ -363,15 +372,15 @@
                 <div class="mockup-url">aza-academy.id</div>
               </div>
               <div class="mockup-body">
-                <div class="mockup-badge"><i class="ri-book-open-line"></i> Bimbel &amp; Catalog</div>
+                <div class="mockup-badge"><i class="ri-book-open-line"></i> <span data-i18n="porto.p2Badge">Bimbel &amp; Katalog</span></div>
                 <div class="mockup-cards">
                   <div class="m-card m-card--accent">
                     <i class="ri-layout-grid-line"></i>
-                    <span>Katalog Kelas</span>
+                    <span data-i18n="porto.p2Mock1">Katalog Kelas</span>
                   </div>
                   <div class="m-card">
                     <i class="ri-award-line"></i>
-                    <span>Program Unggulan</span>
+                    <span data-i18n="porto.p2Mock2">Program Unggulan</span>
                   </div>
                 </div>
               </div>
@@ -382,15 +391,15 @@
           <div class="porto-body">
             <div class="porto-tags">
               <span class="porto-tag">Landing Page</span>
-              <span class="porto-tag porto-tag--gold">Web Catalog</span>
+              <span class="porto-tag porto-tag--gold" data-i18n="porto.p2Tag2">Katalog Web</span>
             </div>
             <h3 class="porto-title">Aza Academy</h3>
-            <p class="porto-desc">
+            <p class="porto-desc" data-i18n="porto.p2Desc">
               Landing Page dan catalog web modern untuk perusahaan bimbingan belajar Aza Academy, dirancang untuk memudahkan calon peserta menelusuri program belajar.
             </p>
             <a href="https://drive.google.com/file/d/133npWG-qQBEFEfa0qVvjFgx7GA9OfUMV/view?usp=sharing"
                class="porto-link" target="_blank" rel="noopener">
-              <span>Lihat Proyek</span>
+              <span data-i18n="porto.p2Btn">Lihat Proyek</span>
               <i class="ri-arrow-right-up-line"></i>
             </a>
           </div>
@@ -424,16 +433,16 @@
 
           <div class="porto-body">
             <div class="porto-tags">
-              <span class="porto-tag">Event Website</span>
+              <span class="porto-tag" data-i18n="porto.p3Tag1">Website Event</span>
               <span class="porto-tag porto-tag--gold">2026</span>
             </div>
             <h3 class="porto-title">Innovation Lab</h3>
-            <p class="porto-desc">
+            <p class="porto-desc" data-i18n="porto.p3Desc">
               Landing Page interaktif untuk event Coaching Clinic Innovation Lab 2026 yang menyajikan informasi agenda, registrasi, dan detail kegiatan secara ringkas.
             </p>
             <a href="https://unesa.me/Innovationlab"
                class="porto-link" target="_blank" rel="noopener">
-              <span>Kunjungi Website</span>
+              <span data-i18n="porto.p3Btn">Kunjungi Website</span>
               <i class="ri-arrow-right-up-line"></i>
             </a>
           </div>
@@ -446,9 +455,9 @@
     <!-- ======================== CONTACT ======================== -->
     <section class="section" id="contact">
       <div class="section-heading" data-aos="fade-up">
-        <span class="section-eyebrow">Hubungi Saya</span>
-        <h2 class="section-title">Mari Mulai <span class="text-gradient">Kolaborasi</span></h2>
-        <p class="section-subtitle">
+        <span class="section-eyebrow" data-i18n="contact.eyebrow">Hubungi Saya</span>
+        <h2 class="section-title" data-i18n-html="contact.title">Mari Mulai <span class="text-gradient">Kolaborasi</span></h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">
           Punya ide proyek web, butuh analisis kebutuhan sistem, atau ingin berdiskusi? Kirim pesan langsung di bawah ini.
         </p>
       </div>
@@ -458,37 +467,37 @@
         <!-- KIRI: Form Kirim Pesan -->
         <div class="contact-form-card">
           <div class="form-header">
-            <h3>Kirim Pesan</h3>
-            <p>Isi formulir di bawah untuk terhubung langsung via email.</p>
+            <h3 data-i18n="contact.formTitle">Kirim Pesan</h3>
+            <p data-i18n="contact.formSub">Isi formulir di bawah untuk terhubung langsung via email.</p>
           </div>
 
           <form id="contactForm" class="contact-form" novalidate>
             <div class="form-group">
-              <label class="form-label" for="inputNama">Nama Lengkap</label>
+              <label class="form-label" for="inputNama" data-i18n="contact.labelName">Nama Lengkap</label>
               <div class="input-wrap">
                 <i class="ri-user-3-line input-icon"></i>
-                <input type="text" class="form-input" placeholder="Nama Anda" id="inputNama" required />
+                <input type="text" class="form-input" placeholder="Nama Anda" data-i18n-placeholder="contact.placeholderName" id="inputNama" required />
               </div>
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="inputEmail">Alamat Email</label>
+              <label class="form-label" for="inputEmail" data-i18n="contact.labelEmail">Alamat Email</label>
               <div class="input-wrap">
                 <i class="ri-mail-line input-icon"></i>
-                <input type="email" class="form-input" placeholder="email@anda.com" id="inputEmail" required />
+                <input type="email" class="form-input" placeholder="email@anda.com" data-i18n-placeholder="contact.placeholderEmail" id="inputEmail" required />
               </div>
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="inputPesan">Pesan</label>
+              <label class="form-label" for="inputPesan" data-i18n="contact.labelMsg">Pesan</label>
               <div class="input-wrap input-wrap--textarea">
                 <i class="ri-chat-3-line input-icon"></i>
-                <textarea class="form-input form-textarea" placeholder="Halo, saya ingin berkolaborasi..." id="inputPesan" required></textarea>
+                <textarea class="form-input form-textarea" placeholder="Halo, saya ingin berkolaborasi..." data-i18n-placeholder="contact.placeholderMsg" id="inputPesan" required></textarea>
               </div>
             </div>
 
             <button type="submit" class="btn btn--primary btn--full" id="btnKirim">
-              <span>Kirim via Email</span>
+              <span data-i18n="contact.submitBtn">Kirim via Email</span>
               <i class="ri-send-plane-fill"></i>
             </button>
           </form>
@@ -499,9 +508,9 @@
           <!-- Banner Foto Profil -->
           <div class="contact-hero-card">
             <div class="contact-hero-text">
-              <span class="contact-status"><span class="status-pulse"></span> Respon Cepat</span>
+              <span class="contact-status"><span class="status-pulse"></span> <span data-i18n="contact.fastResponse">Respon Cepat</span></span>
               <h4>Abrizal Raka Firdiyanto</h4>
-              <p>Junior Web Developer &amp; IT Consultant</p>
+              <p data-i18n="contact.heroRole">Junior Web Developer &amp; Konsultan IT</p>
             </div>
             <div class="contact-photo-frame">
               <img src="IMG/FOTOPROFIL.png" alt="Abrizal Raka Firdiyanto" class="contact-photo" />
@@ -510,14 +519,14 @@
 
           <!-- Daftar Info Kontak -->
           <div class="contact-links-card">
-            <h4 class="info-heading">Saluran Kontak Langsung</h4>
+            <h4 class="info-heading" data-i18n="contact.directHeading">Saluran Kontak Langsung</h4>
 
             <div class="contact-items">
               <a class="contact-item" href="https://wa.me/62895631175246" target="_blank" rel="noopener">
                 <span class="contact-icon icon--green"><i class="ri-whatsapp-fill"></i></span>
                 <div class="contact-detail">
                   <small>WhatsApp</small>
-                  <p>Klik untuk chat</p>
+                  <p data-i18n="contact.waText">Klik untuk chat</p>
                 </div>
                 <i class="ri-arrow-right-up-line contact-arrow"></i>
               </a>
@@ -565,7 +574,7 @@
           <span class="logo-dot"></span>
           <span>Portozall</span>
         </a>
-        <p>© 2026 <strong>Abrizal Raka Firdiyanto</strong>. Dibangun dengan dedikasi &amp; perhatian pada detail.</p>
+        <p data-i18n-html="footer.copy">© 2026 <strong>Abrizal Raka Firdiyanto</strong>. Dibangun dengan dedikasi &amp; perhatian pada detail.</p>
       </div>
       <div class="footer-socials">
         <a href="https://wa.me/62895631175246" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ri-whatsapp-fill"></i></a>
